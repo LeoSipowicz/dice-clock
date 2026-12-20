@@ -1,7 +1,7 @@
 # Making a "Dice Clock"
 
-![finished dice clock](https://storage.googleapis.com/giant-angry-glyptodon/blog/post-photos/dice-flip.gif)### Intro 
-I couldn't really tell you what gave me this idea or what the inspiration was for it. I probably saw a red dice in a movie or something and mashed it into some other ideas floating around in my head. But once I had the idea, it stuck with me, and I was excited about all the elements it would take to pull off. I had just started messing around with electronics and soldering for the first time, so the aspects of combining hardware, software, and a physical structure needed for the project all had me hooked from the start. The whole thing took longer than expected, but no one step felt particularly impossible; it was just a matter of taking it one step at a time until my imagined, animated 3D dice clock formed in front of my eyes.
+![finished dice clock](https://storage.googleapis.com/giant-angry-glyptodon/blog/post-photos/dice-flip.gif)
+I couldn't really tell you what gave me this idea or what the inspiration was for it. I probably saw a red dice in a movie or something and mashed it into some other ideas floating around in my head. But once I had the idea, it stuck with me, and I was excited about all the elements it would take to pull off. I had just started messing around with electronics and soldering for the first time, so the aspects of combining hardware, software, and a physical structure needed for the project all had me hooked from the start. The whole thing took longer than expected, but no one step felt particularly impossible; it was just a matter of taking it one step at a time until, and chunking it up into smaller projects until this object from my mind took shape.
 
 **Blender Animation** 
 ![swapping dice in blender](https://storage.googleapis.com/giant-angry-glyptodon/blog/post-photos/dice-render.gif)
